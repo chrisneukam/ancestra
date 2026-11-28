@@ -561,7 +561,7 @@ Research Asset Added
 
 ↓
 
-Research Health Updates
+Research Summary Updates
 ```
 
 ```text

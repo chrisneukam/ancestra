@@ -16,7 +16,7 @@ FocusObjectId
 
 Metadata
 
-ResearchHealth
+ResearchSummary
 
 ResearchAssets
 

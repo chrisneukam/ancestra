@@ -21,7 +21,7 @@ Inspector
 - FocusObjectType
 - FocusObjectId
 - Metadata
-- ResearchHealth
+- ResearchSummary
 - ResearchAssets
 - RelatedObjects
 

@@ -283,11 +283,7 @@ The inspector reflects the active family.
 Possible sections:
 
 ```text
-Research Health
-
-Research Asset Summary
-
-Relationship Summary
+Research Summary
 
 Related Families
 

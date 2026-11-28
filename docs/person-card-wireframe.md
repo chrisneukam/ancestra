@@ -307,9 +307,7 @@ The inspector reflects the active person.
 Possible sections:
 
 ```text
-Research Health
-
-Research Asset Summary
+Research Summary
 
 Relationship Summary
 
