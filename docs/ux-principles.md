@@ -105,6 +105,10 @@ Every genealogical fact ultimately belongs to one or more persons.
 
 However, researchers often work within a family context.
 
+Every genealogical fact ultimately belongs to one or more persons.
+
+However, researchers often work within a family context.
+
 A family card provides a natural working environment for entering and reviewing genealogy information.
 
 Therefore:
@@ -113,6 +117,47 @@ Therefore:
 - Family is often the central research and editing context.
 - Neither workflow should be preferred over the other.
 - Users must be free to start their research with a person or with a family.
+
+### Ownership Principle
+
+Ancestra separates person-owned data from family-owned relationship context.
+
+Data belongs to Persons.
+
+Relations belong to Families.
+
+Persons own genealogical facts.
+
+Examples:
+
+- Names
+- Birth Information
+- Death Information
+- Occupations
+- Personal Events
+
+Families own relationship context.
+
+Examples:
+
+- Partnerships
+- Parent-Child Relationships
+- Family Membership
+- Household Context
+
+This distinction guides workspace design.
+
+Person Cards edit person-owned data.
+
+Family Cards edit relationship context.
+
+The application should avoid exposing the same relationship editing workflow in multiple locations.
+
+Users should always know where a change belongs.
+
+Person Card = Identity Editing
+
+Family Card = Relationship Editing
 
 Examples:
 
