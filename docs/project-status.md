@@ -21,12 +21,23 @@ UX Foundation Completed
 - workspace-layout.md
 - navigator-concept.md
 - inspector-concept.md
+- inspector-wireframe.md
+- inspector-interactions.md
 
 ### Workspace Objects
 
+Family Card
+
 - family-card-concept.md
 - family-card-layout.md
+- family-card-wireframe.md
+- family-card-interactions.md
+
+Person Card
+
 - person-card-concept.md
+- person-card-wireframe.md
+- person-card-interactions.md
 
 ### Research Assets
 
@@ -69,9 +80,19 @@ UX Foundation Completed
 
 - Person = Identity
 - Family = Context
+- Research Asset = Evidence
 
 - Research happens in families
+
 - Data belongs to persons
+- Relations belong to families
+
+- Explorer = Graph Traversal
+- Search = Global Navigation
+
+- Workspace = Edit
+- Navigator = Traverse
+- Inspector = Inspect
 
 - Explorer = Graph Traversal
 - Search = Global Navigation
@@ -98,16 +119,38 @@ UX Foundation Completed
 
 ## Recently Completed
 
-### Research Assets
+### Workspace Object Refinement
 
-- research-assets-concept.md
-- add-research-evidence.md
+- family-card-wireframe.md
+- family-card-interactions.md
+- person-card-wireframe.md
+- person-card-interactions.md
+
+### Inspector
+
+- inspector-wireframe.md
+- inspector-interactions.md
+
+### UX Principles
+
+- Ownership Principle
+  - Data belongs to Persons
+  - Relations belong to Families
 
 ## Next Planned Work Package
 
-Research Asset Integration
+Project Health And Duplicate Review
 
 Topics:
 
-- integrate research assets into family card
-- integrate research assets into person card
+- project-health-concept.md
+- duplicate-review-concept.md
+- duplicate-review-workflow.md
+
+Focus:
+
+- project-wide quality indicators
+- duplicate candidate review
+- relationship integrity indicators
+- missing research indicators
+- integration with duplicate detection
