@@ -97,15 +97,19 @@ Opening Project Health must not:
 - Trigger mandatory review activities.
 - Replace the researcher's existing workspace state.
 
-The specific access mechanism is not defined by this document.
+Project Health is a singleton, read-only, non-entity Workspace tab for the active project workspace.
 
-It must integrate with the established workspace navigation model.
+Opening Project Health activates the existing Project Health tab if one is already open; otherwise, it creates exactly one persistent Project Health tab. It must never create a Preview Tab or a second Project Health tab.
+
+When Project Health is active, the Workspace owns focus without an inspectable domain object context. The Navigator has no focused graph object and the Inspector has no object-specific content; neither retains an independent previous object context.
+
+The specific application command or control used to access Project Health is not defined by this document. It must integrate with the established Workspace navigation model.
 
 ---
 
 ## Leaving Project Health
 
-Researchers may leave Project Health at any time.
+Researchers may leave Project Health at any time by navigating to or activating another Workspace tab. The Project Health tab remains available for reuse until explicitly closed.
 
 Leaving Project Health does not require:
 
@@ -220,7 +224,11 @@ Duplicate comparison uses existing Workspace capabilities.
 
 Both candidate objects must be accessible without requiring a dedicated review interface.
 
-The researcher may switch between the corresponding Workspace tabs.
+The established Workspace model permits only one Preview Tab at a time. Opening the second candidate as a new preview may replace the first candidate's preview.
+
+To compare both candidates across tabs, the researcher may preserve the first candidate's tab using the existing tab persistence mechanism (for example, pinning it) before navigating to the second candidate. This is a normal Workspace action, not a duplicate-specific review operation.
+
+The researcher may then switch between the corresponding Workspace tabs. No special comparison mode or automatic promotion is introduced.
 
 Project Health must not require a particular comparison sequence.
 

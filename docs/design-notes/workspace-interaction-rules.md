@@ -28,7 +28,9 @@ The Workspace is the single owner of application focus.
 
 No other component may own focus.
 
-The currently active workspace tab determines the active research context.
+The currently active workspace tab determines the active Workspace view context.
+
+A view may provide a domain object context, but it is not required to do so.
 
 Examples:
 
@@ -36,13 +38,19 @@ Person Card
 
 ↓
 
-Focus = Person
+Focus = Person Card; Domain Object Context = Person
 
 Family Card
 
 ↓
 
-Focus = Family
+Focus = Family Card; Domain Object Context = Family
+
+Project Health
+
+↓
+
+Focus = Project Health; Domain Object Context = None
 
 ---
 
@@ -56,7 +64,9 @@ The Navigator never owns focus.
 
 The Navigator never maintains an independent selection.
 
-The Navigator displays graph context around the current workspace object.
+When the active view provides a domain object, the Navigator displays graph context around it.
+
+When a non-entity view is active, the Navigator has no focused graph object and does not retain an independent selection of the previously focused object.
 
 Workspace
 
@@ -80,6 +90,8 @@ The Inspector never owns focus.
 
 The Inspector never maintains an independent selection.
 
+When the active view provides no inspectable domain object, the Inspector displays no object-specific content. It must not retain the previously focused object or duplicate Project Health.
+
 Workspace
 
 ↓
@@ -96,7 +108,9 @@ Inspector Updates
 
 ## Single Source Of Truth
 
-Exactly one object owns focus at any time.
+Exactly one Workspace view owns focus when a tab is active.
+
+The view may or may not provide a domain object context. The absence of an object context does not mean that Workspace focus is absent. When no tab is active, the Workspace default state does not invent a domain object context.
 
 There must never be:
 
@@ -236,13 +250,19 @@ Activate Person Tab
 
 ↓
 
-Person becomes focus
+Focus = Person Card; Domain Object Context = Person
 
 Activate Family Tab
 
 ↓
 
-Family becomes focus
+Focus = Family Card; Domain Object Context = Family
+
+Activate Project Health Tab
+
+↓
+
+Focus = Project Health; Domain Object Context = None
 
 Navigator and Inspector must update accordingly.
 

@@ -26,7 +26,9 @@ Whenever workspace behavior is uncertain, the rules defined here should be prefe
 
 # Core Principle
 
-Ancestra maintains exactly one active focus.
+Ancestra maintains exactly one active Workspace view focus while a tab is active.
+
+The active view may provide a domain object context or may be a non-entity view, such as Project Health.
 
 Workspace owns focus.
 
@@ -89,6 +91,8 @@ The Navigator never owns focus.
 The Inspector never owns focus.
 
 Both are reactive views.
+
+When Project Health is active, the Workspace focus is Project Health, but there is no domain object context. The Navigator has no focused graph object and the Inspector has no object-specific context. Neither retains a previous object as its independent focus.
 
 ---
 
@@ -199,6 +203,8 @@ The Inspector may provide:
 - Navigation Actions
 
 The Inspector must not become a secondary editing surface.
+
+When the active Workspace view has no inspectable domain object, the Inspector displays no object-specific content.
 
 ---
 
@@ -434,6 +440,24 @@ Inspector reflects Family
 
 ---
 
+Example:
+
+User activates Project Health Tab
+
+↓
+
+Workspace Focus changes to Project Health (non-entity view)
+
+↓
+
+Navigator has no focused graph object
+
+↓
+
+Inspector has no inspectable object context
+
+---
+
 # Tab Closing
 
 Closing a tab removes the view from the workspace.
@@ -466,11 +490,9 @@ The following rules must always be true.
 
 ## Single Focus
 
-Exactly one workspace object owns focus.
+Exactly one Workspace view owns focus when a tab is active.
 
-Never zero.
-
-Never multiple.
+Never multiple. The active view may have no domain object context. When all tabs are closed, the Workspace displays its default state without inventing an active object.
 
 ---
 
@@ -508,6 +530,6 @@ Research work should never be lost through exploration.
 
 ## Workspace Is Authoritative
 
-The active workspace tab is the single source of truth for the current research context.
+The active workspace tab is the single source of truth for the current application view context and, where applicable, its domain object context.
 
 All surrounding UI elements react to workspace state.

@@ -22,9 +22,11 @@ The Workspace owns tab activation and focus. The Inspector receives no inspectab
 - `duplicateCandidates`: ordered, read-only `DuplicateCandidateViewModel` entries.
 - `consistencyIssues`: read-only `ConsistencyIssueViewModel` entries.
 - `researchOpportunities`: read-only `ResearchOpportunityViewModel` entries.
-- `dataStatus`: `notLoaded | updating | current | unavailable` reflecting freshness of the derived results, not the quality of research.
+- `domainDataStatus`: a mapping keyed by `overview | duplicateCandidates | dataConsistency | researchOpportunities`, with each domain holding `notLoaded | updating | current | unavailable`. These states represent the freshness and availability of that domain's derived results, not research quality.
 
 All counts must correspond to an identifiable snapshot of the current project. Count a duplicate _pair_ once, not twice for its two object references. The model must not display stale aggregates as current.
+
+Each domain can refresh or become unavailable independently. An updating or unavailable domain must not cause other domains' current results to be labeled stale; likewise, a current status in one domain does not certify the freshness of another. Aggregated overview counts whose dependencies are outdated must not be presented as current.
 
 ## Mapping and Rules
 

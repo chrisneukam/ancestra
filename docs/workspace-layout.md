@@ -26,11 +26,13 @@ Inspector reflects focus.
 
 The workspace is the single source of truth for the current user context.
 
-More precisely, the active workspace tab provides the current focus context.
+More precisely, the active workspace tab provides the current focus context, which may or may not include a domain object.
 
 All surrounding user interface elements derive their state from the active tab.
 
 Neither navigator nor inspector maintain independent selection states.
+
+When a non-entity Workspace view such as Project Health is active, the Workspace still owns focus. The Navigator has no focused graph object and the Inspector has no object-specific context; neither retains a previous object as an independent selection.
 
 ---
 
@@ -98,7 +100,7 @@ Its purpose is to answer the question:
 
 > What am I currently working on?
 
-All primary editing occurs inside the workspace.
+All primary editing occurs inside the workspace. Not all Workspace views are editors: Project Health is a read-only, non-entity Workspace view.
 
 The workspace follows the principle:
 
@@ -113,6 +115,7 @@ Objects opened in the workspace may include:
 - Place Cards
 - Generated Views
 - Research Views
+- Project Health (read-only, non-entity view)
 
 Research Assets are not primary workspace objects.
 
@@ -143,6 +146,8 @@ The inspector is not the primary editing surface.
 The inspector always reflects the active workspace tab.
 
 Changing the active workspace tab immediately updates the inspector.
+
+When the active view provides no inspectable domain object, the Inspector displays no object-specific information and does not become a project-wide Inspector.
 
 Examples:
 
@@ -313,6 +318,6 @@ Potential future enhancements include:
 - Pinned inspectors
 - Additional navigator tools
 - Advanced search views
-- Duplicate review workspaces
+- Additional project-wide read-only views consistent with the existing Workspace model
 
 These features should build upon the existing focus model rather than replacing it.

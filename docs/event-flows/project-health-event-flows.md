@@ -24,7 +24,9 @@ No Person/Family tab is closed; no research task is started.
 5. Workspace consumes focus; Navigator and Inspector follow the resulting focused object.
 6. Candidate existence is unchanged by the navigation.
 
-A second object can be opened independently by the same mechanism. No automatic dual-tab creation, split view, special comparison surface, or review transition occurs.
+Before opening the second candidate, the researcher may preserve the first candidate's Preview Tab using normal Workspace tab persistence (for example, pinning it). Otherwise, opening a second preview may replace the first because only one Preview Tab is permitted.
+
+A second object can be opened independently by the same navigation mechanism. Neither Project Health nor Duplicate Detection automatically pins, promotes, or opens both tabs. No forced split view, special comparison surface, or review transition occurs.
 
 ## Flow 3: Project Data Changes
 

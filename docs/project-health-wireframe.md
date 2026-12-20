@@ -88,6 +88,8 @@ RESEARCH OPPORTUNITIES                                [Back to overview]
 
 ## Navigation and Focus
 
+Project Health occupies one reusable, persistent, read-only Workspace tab. A request to open it reactivates that tab if it exists rather than creating another. While active, it supplies no domain object for Navigator or Inspector context.
+
 1. The researcher explicitly opens Project Health using application navigation that remains to be specified.
 2. The overview offers voluntary access to its detailed information domains.
 3. From an item, the researcher may choose the relevant object; the Workspace handles activation and tab reuse.
@@ -110,7 +112,7 @@ This wireframe does not define a dashboard health score, research grading, task 
 
 ## Open Design Questions
 
-- Where does Project Health live in the global application navigation, and does it participate in Workspace tabs? This must be decided against the existing workspace layout rules, not assumed by this wireframe.
+- Where should the global Project Health access command be placed? It must integrate with the existing application navigation without creating a competing navigation model.
 - Which concise identity fields are appropriate for a person or family candidate summary? Define these in view models, respecting available fields and data ownership.
 - How should large candidate sets be filtered or grouped without implying priority or review status? Define this when designing interactions for larger data sets.
 
