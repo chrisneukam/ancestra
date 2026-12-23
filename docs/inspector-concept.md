@@ -188,6 +188,16 @@ Primary editing remains within the workspace.
 
 # Inspector Behavior
 
+## Non-Entity Workspace Views
+
+The active Workspace view may not provide an inspectable domain object.
+
+In that case, the Inspector displays no object-specific content and does not retain the previously focused domain object's information.
+
+Non-entity Workspace views do not introduce special Inspector variants or a project-wide Inspector. This includes Project Health and applies equally to future non-entity Workspace views.
+
+## Focus Reflection
+
 The Inspector always follows the active workspace tab.
 
 When the active workspace changes:

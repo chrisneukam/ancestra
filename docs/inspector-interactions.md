@@ -64,6 +64,8 @@ Inspector shows Family Context
 
 The Inspector never determines context independently.
 
+If the active Workspace view has no inspectable domain object (for example, Project Health), the Inspector shows no object-specific content. It must not retain the previously focused object's context or introduce a special project-wide Inspector.
+
 ---
 
 ## Read-Only First
@@ -309,23 +311,13 @@ Standard workspace navigation rules apply.
 
 ---
 
-## Review Duplicate Candidate
+## Candidate Navigation Boundary
 
-The Inspector may provide:
+The Inspector may expose object-specific duplicate candidates as factual, read-only context.
 
-```text
-Open Candidate
-```
+Selecting a candidate may navigate to the corresponding Person Card or Family Card through standard Workspace navigation.
 
-or
-
-```text
-Compare Candidate
-```
-
-actions.
-
-Duplicate resolution remains outside the Inspector.
+The Inspector does not provide a dedicated comparison action, review state, or resolution workflow. Researchers compare objects using existing Workspace tabs; Project Health remains the project-wide aggregation entry point.
 
 ---
 
